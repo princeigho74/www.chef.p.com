@@ -6,9 +6,9 @@ Developed by Prince Igho.
 Her portrait and video are built into the file, so they show without any other files. Only `index.html` is needed to publish.
 
 ## Adding her dish photos
-The nine dishes show a food icon until you add a photo. Create a `media` folder next to `index.html` and add photos with these exact names (lowercase, `.jpg`):
+The twelve dishes show a food icon until you add a photo. Create a `media` folder next to `index.html` and add photos with these exact names (lowercase, `.jpg`):
 
-`ohwo-soup.jpg`, `banga-soup.jpg`, `eba-semo.jpg`, `jambalaya.jpg`, `alfredo-pasta.jpg`, `seafood.jpg`, `jollof-rice.jpg`, `fried-rice.jpg`, `pepper-soup.jpg`
+`ohwo-soup.jpg` (Owho soup), `banga-soup.jpg`, `eba-semo.jpg`, `egusi-soup.jpg`, `jambalaya.jpg`, `alfredo-pasta.jpg`, `seafood.jpg`, `seafood-okro.jpg`, `chinese-rice.jpg`, `jollof-rice.jpg`, `fried-rice.jpg`, `pepper-soup.jpg`
 
 Keep each photo under about 1 MB. Or send the photos to Claude and ask for them to be built into the page.
 
